@@ -1,0 +1,89 @@
+baseURL: "https://example.org/"
+languageCode: "ko-KR"
+title: "맥스짱의 시선"
+theme: "PaperMod"
+
+# 최신 Hugo 설정 (v0.128.0+)
+pagination:
+  pagerSize: 5
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+# 최소화 설정
+minify:
+  disableXML: true
+  minifyOutput: true
+
+# 마크업 설정 (코드 하이라이팅)
+markup:
+  highlight:
+    noClasses: false
+    codeFences: true
+    guessSyntax: true
+    lineNos: true
+    style: github
+
+params:
+  env: production # SEO 기능 활성화에 필수!
+  title: "내 블로그"
+  description: "개인 블로그입니다"
+  author: "이명훈"
+  
+  # 기본 표시 옵션
+  ShowReadingTime: true
+  ShowShareButtons: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: true
+  UseHugoToc: true
+  
+  # 테마 설정
+  defaultTheme: auto # dark, light, auto
+  disableThemeToggle: false
+  
+  # 홈 페이지 정보
+  homeInfoParams:
+    Title: "안녕하세요! 👋 맥스짱입니다."
+    Content: "맥스짱의 시선을 글로 옮깁니다."
+  
+  # 소셜 아이콘 (선택사항)
+  socialIcons:
+    - name: github
+      url: "https://github.com/yourusername"
+    - name: email
+      url: "mailto:your@email.com"
+    - name: rss
+      url: "/index.xml"
+
+# 메뉴 설정
+menu:
+  main:
+    - identifier: home
+      name: 홈
+      url: /
+      weight: 10
+    - identifier: posts
+      name: 포스트
+      url: /posts/
+      weight: 20
+    - identifier: about
+      name: 소개
+      url: /about/
+      weight: 30
+
+# 검색 기능을 위한 출력 설정 (필수!)
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+# 분류 체계
+taxonomies:
+  tag: tags
+  category: categories
+  series: series

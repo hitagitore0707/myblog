@@ -1,0 +1,16 @@
+# Hugo 빌드 결과물
+/public/
+/resources/_gen/
+
+# Hugo 캐시
+.hugo_build.lock
+
+# macOS
+.DS_Store
+
+# 에디터
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
